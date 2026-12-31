@@ -1,0 +1,32 @@
+# 构建与打包产物
+build/
+build_*/
+dist/
+*.spec.bak
+*.exe
+*.dll
+!wintun/wintun.dll
+*.pyd
+*.so
+__pycache__/
+*.py[cod]
+
+# 运行时个人配置、身份私钥与日志（严禁提交）
+remote.cfg
+mesh_identity.json
+mesh_svc_state.json
+mesh_svc.stop
+unlock_svc.stop
+debug.log
+*.log
+hw_probe.txt
+sessions.json
+
+# 临时与开发环境
+.vscode/
+.idea/
+.workbuddy/
+.build_tmp/
+*.zip
+*.png
+!docs/*.png

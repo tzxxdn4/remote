@@ -1,0 +1,16 @@
+{
+  "ip": "your.relay.example",
+  "port": "59666",
+  "code": "666666",
+  "role": "host",
+  "audio": 1,
+  "codec": "auto",
+  "fps": "60",
+  "res": "1080p",
+  "vcodec": "h264",
+  "enc": "auto",
+  "mesh": 0,
+  "mesh_group": "666666",
+  "mesh_vip": "10.99.0.1",
+  "mesh_wg_port": 51820
+}

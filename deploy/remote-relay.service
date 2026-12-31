@@ -1,0 +1,13 @@
+[Unit]
+Description=remote relay (UU-style remote desktop relay server)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /www/wwwroot/remote/remote_server.py 59666
+Restart=always
+RestartSec=3
+User=root
+# 想降权就跑 useradd -r remote，然后改 User=remote
+
+[Install]
+WantedBy=multi-user.target
